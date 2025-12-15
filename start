@@ -1,0 +1,13 @@
+#!/bin/bash
+
+title() {
+	echo -e "\n- $1" | tr '[:lower:]' '[:upper:]'
+}
+
+title "DOCKER"
+docker compose up -d
+
+title "STATUS DOCKER"
+docker ps
+
+./mvnw spring-boot:run
